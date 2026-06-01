@@ -1,0 +1,79 @@
+[
+  {
+    "id": "h_001",
+    "parcelId": "z_001",
+    "cycleId": "hc_001",
+    "harvestedAt": "2026-04-12",
+    "quantity": 240,
+    "unit": "kg",
+    "unitPrice": 1.8,
+    "cost": 80,
+    "qualityRating": 4
+  },
+  {
+    "id": "h_002",
+    "parcelId": "z_001",
+    "cycleId": "hc_001",
+    "harvestedAt": "2026-04-26",
+    "quantity": 310,
+    "unit": "kg",
+    "unitPrice": 1.85,
+    "cost": 90,
+    "qualityRating": 5
+  },
+  {
+    "id": "h_003",
+    "parcelId": "z_001",
+    "cycleId": "hc_002",
+    "harvestedAt": "2025-12-10",
+    "quantity": 280,
+    "unit": "kg",
+    "unitPrice": 1.7,
+    "cost": 85,
+    "qualityRating": 4
+  },
+  {
+    "id": "h_004",
+    "parcelId": "z_001",
+    "cycleId": "hc_002",
+    "harvestedAt": "2025-12-22",
+    "quantity": 350,
+    "unit": "kg",
+    "unitPrice": 1.95,
+    "cost": 95,
+    "qualityRating": 5
+  },
+  {
+    "id": "h_005",
+    "parcelId": "z_002",
+    "cycleId": "hc_003",
+    "harvestedAt": "2026-04-30",
+    "quantity": 600,
+    "unit": "units",
+    "unitPrice": 0.5,
+    "cost": 60,
+    "qualityRating": 4
+  },
+  {
+    "id": "h_006",
+    "parcelId": "z_003",
+    "cycleId": "hc_004",
+    "harvestedAt": "2025-11-05",
+    "quantity": 1.4,
+    "unit": "tons",
+    "unitPrice": 3200,
+    "cost": 1100,
+    "qualityRating": 4
+  },
+  {
+    "id": "h_007",
+    "parcelId": "z_003",
+    "cycleId": "hc_004",
+    "harvestedAt": "2025-12-12",
+    "quantity": 0.9,
+    "unit": "tons",
+    "unitPrice": 3300,
+    "cost": 800,
+    "qualityRating": 5
+  }
+]

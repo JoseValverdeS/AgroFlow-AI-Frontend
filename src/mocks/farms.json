@@ -1,0 +1,11 @@
+[
+  {
+    "id": "f_001",
+    "ownerId": "u_001",
+    "name": "Finca El Mirador",
+    "location": { "latitude": 9.9281, "longitude": -84.0907 },
+    "areaHectares": 12.5,
+    "zoneIds": ["z_001", "z_002"],
+    "createdAt": "2026-01-15T10:05:00.000Z"
+  }
+]

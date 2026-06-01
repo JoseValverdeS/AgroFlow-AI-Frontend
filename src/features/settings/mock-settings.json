@@ -1,0 +1,49 @@
+{
+  "account": {
+    "id": "user-mock-1",
+    "fullName": "Emanuel Barrantes",
+    "email": "ebarrantesdelgadillo500@gmail.com",
+    "role": "Productor",
+    "plan": "Plan Pro",
+    "avatarUrl": null
+  },
+  "appVersion": "1.0.0",
+  "sections": [
+    {
+      "id": "preferences",
+      "title": "PREFERENCIAS",
+      "items": [
+        { "id": "notifications", "label": "Notificaciones",            "type": "link",  "icon": "bell",       "href": "/settings/notifications" },
+        { "id": "permissions",   "label": "Permisos del dispositivo",  "type": "link",  "icon": "lock",       "href": "/settings/permissions" },
+        { "id": "appearance",    "label": "Apariencia",                "type": "value", "icon": "paintbrush", "value": "Auto",    "href": "/settings/appearance" },
+        { "id": "units",         "label": "Unidades y región",         "type": "value", "icon": "ruler",      "value": "Métrico", "href": "/settings/units" },
+        { "id": "sync",          "label": "Conectividad y sincronización", "type": "link", "icon": "wifi",   "href": "/settings/sync" },
+        { "id": "ai",            "label": "AI y automatizaciones",     "type": "link",  "icon": "sparkles",   "href": "/settings/ai" }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "PRIVACIDAD",
+      "items": [
+        { "id": "data-privacy", "label": "Datos y privacidad", "type": "link", "icon": "shield", "href": "/settings/privacy" }
+      ]
+    },
+    {
+      "id": "help",
+      "title": "AYUDA",
+      "items": [
+        { "id": "help-center", "label": "Centro de ayuda",      "type": "link",  "icon": "help-circle", "href": "/settings/help" },
+        { "id": "contact",     "label": "Contactar soporte",    "type": "link",  "icon": "mail",        "href": "mailto:soporte@agroflow.ai" },
+        { "id": "about",       "label": "Acerca de AgroFlow",   "type": "value", "icon": "info",        "value": "v1.0.0", "href": "/settings/about" }
+      ]
+    },
+    {
+      "id": "danger",
+      "title": "CUENTA",
+      "items": [
+        { "id": "sign-out",       "label": "Cerrar sesión",     "type": "link", "icon": "log-out" },
+        { "id": "delete-account", "label": "Eliminar cuenta",   "type": "link", "icon": "trash", "danger": true }
+      ]
+    }
+  ]
+}

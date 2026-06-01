@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ip_001",
+    "zoneId": "z_001",
+    "status": "scheduled",
+    "windows": [
+      { "startsAt": "2026-05-04T18:00:00.000Z", "durationMinutes": 20, "liters": 600 }
+    ],
+    "createdBy": "u_001",
+    "createdAt": "2026-05-04T07:30:00.000Z"
+  }
+]

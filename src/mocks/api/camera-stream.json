@@ -1,0 +1,16 @@
+{
+  "hls": {
+    "cameraId": "cam-greenhouse-2",
+    "protocol": "hls",
+    "url": "https://stream.example.test/cam-greenhouse-2/index.m3u8",
+    "posterUrl": "https://cdn.example.test/cam-greenhouse-2/poster.jpg",
+    "expiresAt": "2026-05-04T15:42:00.000Z"
+  },
+  "webrtc": {
+    "cameraId": "cam-field-north",
+    "protocol": "webrtc",
+    "url": "wss://signaling.example.test/cam-field-north",
+    "posterUrl": "https://cdn.example.test/cam-field-north/poster.jpg",
+    "expiresAt": "2026-05-04T15:42:00.000Z"
+  }
+}

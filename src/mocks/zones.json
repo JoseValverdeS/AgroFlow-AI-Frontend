@@ -1,0 +1,71 @@
+[
+  {
+    "id": "z_001",
+    "farmId": "f_001",
+    "name": "Invernadero Norte",
+    "crop": "tomato",
+    "cropVariety": "Tomate Cherry",
+    "areaHectares": 0.12,
+    "dimensions": { "widthMeters": 30, "lengthMeters": 40, "plantSpacingMeters": 1.0 },
+    "plantCount": 1100,
+    "plantingDate": "2026-02-10",
+    "status": "harvesting",
+    "sensorProfileId": "sp_standard",
+    "sensorIds": ["s_001", "s_002"],
+    "cameraStreamIds": ["cam_001"],
+    "notes": "Riego por goteo, tutorado vertical.",
+    "thresholds": {
+      "soil_moisture": { "metric": "soil_moisture", "unit": "%", "enabled": true, "criticalMin": 25, "idealMin": 60, "idealMax": 80, "criticalMax": 95 },
+      "air_temperature": { "metric": "air_temperature", "unit": "°C", "enabled": true, "criticalMin": 8, "idealMin": 18, "idealMax": 28, "criticalMax": 35 },
+      "humidity": { "metric": "humidity", "unit": "%", "enabled": true, "criticalMin": 30, "idealMin": 60, "idealMax": 80, "criticalMax": 90 },
+      "light_intensity": { "metric": "light_intensity", "unit": "lux", "enabled": true, "criticalMin": 5000, "idealMin": 20000, "idealMax": 70000, "criticalMax": 100000 }
+    },
+    "createdAt": "2026-01-20T08:00:00.000Z"
+  },
+  {
+    "id": "z_002",
+    "farmId": "f_001",
+    "name": "Lote Sur",
+    "crop": "lettuce",
+    "cropVariety": "Lechuga Romana",
+    "areaHectares": 0.2,
+    "dimensions": { "widthMeters": 50, "lengthMeters": 40, "plantSpacingMeters": 0.3 },
+    "plantCount": 6500,
+    "plantingDate": "2026-03-05",
+    "status": "growing",
+    "sensorProfileId": "sp_basic",
+    "sensorIds": ["s_003"],
+    "cameraStreamIds": [],
+    "notes": "Rotación con apio prevista para próximo ciclo.",
+    "thresholds": {
+      "soil_moisture": { "metric": "soil_moisture", "unit": "%", "enabled": true, "criticalMin": 30, "idealMin": 65, "idealMax": 85, "criticalMax": 95 },
+      "air_temperature": { "metric": "air_temperature", "unit": "°C", "enabled": true, "criticalMin": 4, "idealMin": 12, "idealMax": 22, "criticalMax": 30 },
+      "humidity": { "metric": "humidity", "unit": "%", "enabled": true, "criticalMin": 40, "idealMin": 60, "idealMax": 80, "criticalMax": 92 },
+      "light_intensity": { "metric": "light_intensity", "unit": "lux", "enabled": true, "criticalMin": 3000, "idealMin": 10000, "idealMax": 35000, "criticalMax": 60000 }
+    },
+    "createdAt": "2026-02-15T08:00:00.000Z"
+  },
+  {
+    "id": "z_003",
+    "farmId": "f_001",
+    "name": "Cafetal Loma Alta",
+    "crop": "coffee",
+    "cropVariety": "Caturra",
+    "areaHectares": 1.5,
+    "dimensions": { "widthMeters": 100, "lengthMeters": 150, "plantSpacingMeters": 1.5 },
+    "plantCount": 6000,
+    "plantingDate": "2024-04-15",
+    "status": "growing",
+    "sensorProfileId": "sp_advanced",
+    "sensorIds": [],
+    "cameraStreamIds": [],
+    "notes": "Sombrío con poró. Cosecha principal Oct-Dic.",
+    "thresholds": {
+      "soil_moisture": { "metric": "soil_moisture", "unit": "%", "enabled": true, "criticalMin": 30, "idealMin": 50, "idealMax": 80, "criticalMax": 92 },
+      "air_temperature": { "metric": "air_temperature", "unit": "°C", "enabled": true, "criticalMin": 10, "idealMin": 18, "idealMax": 24, "criticalMax": 30 },
+      "humidity": { "metric": "humidity", "unit": "%", "enabled": true, "criticalMin": 50, "idealMin": 65, "idealMax": 85, "criticalMax": 92 },
+      "rainfall_24h": { "metric": "rainfall_24h", "unit": "mm", "enabled": true, "idealMax": 30, "criticalMax": 80 }
+    },
+    "createdAt": "2024-04-15T08:00:00.000Z"
+  }
+]

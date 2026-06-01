@@ -1,0 +1,78 @@
+{
+  "global": {
+    "fincaName": "Los Almendros",
+    "sectorName": "Norte",
+    "zonesAuto": 3,
+    "zonesManualRunning": 1,
+    "zonesError": 1,
+    "tankLitersAvailable": 4200,
+    "tankLitersCapacity": 10000,
+    "linePressureBar": 2.3
+  },
+  "zones": [
+    {
+      "zoneId": "zone-a",
+      "zoneName": "Zona A",
+      "cropPhase": "Tomate Fase 3",
+      "mode": "automatic",
+      "status": "idle",
+      "planLabel": "Tomate-F3",
+      "nextRunIso": "2026-05-04T22:00:00.000Z",
+      "soilMoisturePct": 28,
+      "soilMoistureTargetMin": 32,
+      "soilMoistureTargetMax": 38,
+      "hasConflict": true
+    },
+    {
+      "zoneId": "zone-b",
+      "zoneName": "Zona B",
+      "cropPhase": "Lechuga",
+      "mode": "manual",
+      "status": "running",
+      "runningTotalSec": 600,
+      "runningRemainingSec": 272,
+      "flowLpm": 38,
+      "deliveredLiters": 145,
+      "estimatedLiters": 380
+    },
+    {
+      "zoneId": "zone-c",
+      "zoneName": "Zona C",
+      "cropPhase": "Pimiento",
+      "mode": "automatic",
+      "status": "error",
+      "failureReason": "Sin caudal detectado tras 30 s",
+      "failureMinutesAgo": 12
+    },
+    {
+      "zoneId": "zone-d",
+      "zoneName": "Zona D",
+      "cropPhase": "Vivero (crítica)",
+      "mode": "paused",
+      "status": "forbidden"
+    }
+  ],
+  "activity": [
+    {
+      "id": "act-1",
+      "timestamp": "2026-05-04T14:42:00.000Z",
+      "zoneName": "Zona B",
+      "message": "Manual iniciado · 380 L · Emanuel",
+      "status": "pending"
+    },
+    {
+      "id": "act-2",
+      "timestamp": "2026-05-04T14:30:00.000Z",
+      "zoneName": "Zona C",
+      "message": "Auto FALLIDO · sin caudal",
+      "status": "error"
+    },
+    {
+      "id": "act-3",
+      "timestamp": "2026-05-04T10:00:00.000Z",
+      "zoneName": "Zona A",
+      "message": "Auto ejecutado · 145 L (−3% vs. plan)",
+      "status": "success"
+    }
+  ]
+}

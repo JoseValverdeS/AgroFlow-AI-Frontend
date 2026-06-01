@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dev_001",
+    "farmId": "f_001",
+    "parcelId": "z_001",
+    "templateId": "dt_camera_only",
+    "role": "camera",
+    "name": "RPi-Cam-Norte",
+    "serialNumber": "10000000abcd1234",
+    "macAddress": "DC:A6:32:00:11:22",
+    "firmwareVersion": "1.4.2",
+    "status": "online",
+    "lastSeenAt": "2026-05-06T11:30:00.000Z",
+    "mqttClientId": "agroflow/f_001/dev_001",
+    "sensorIds": [],
+    "cameraStreamIds": ["cam_001"],
+    "actuatorIds": [],
+    "notes": "Cámara IMX500 dedicada al fenotipado del invernadero norte.",
+    "createdAt": "2026-03-01T09:00:00.000Z"
+  },
+  {
+    "id": "dev_002",
+    "farmId": "f_001",
+    "templateId": "dt_multipurpose_standard",
+    "role": "multipurpose",
+    "name": "RPi-Stock-Galpón",
+    "status": "provisioning",
+    "sensorIds": [],
+    "cameraStreamIds": [],
+    "actuatorIds": [],
+    "notes": "Pi de respaldo en bodega, aún no asignado a parcela.",
+    "createdAt": "2026-04-20T14:00:00.000Z"
+  }
+]

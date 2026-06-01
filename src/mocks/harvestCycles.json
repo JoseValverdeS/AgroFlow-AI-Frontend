@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hc_001",
+    "parcelId": "z_001",
+    "label": "Ciclo 2026 V1",
+    "startedAt": "2026-02-10",
+    "expectedEndAt": "2026-06-30",
+    "status": "active",
+    "budgetedCost": 1200,
+    "notes": "Primer ciclo del año en invernadero norte."
+  },
+  {
+    "id": "hc_002",
+    "parcelId": "z_001",
+    "label": "Ciclo 2025 V2",
+    "startedAt": "2025-09-01",
+    "expectedEndAt": "2026-01-15",
+    "closedAt": "2026-01-20",
+    "status": "closed",
+    "budgetedCost": 1100,
+    "notes": "Ciclo previo. Cierre con buena producción."
+  },
+  {
+    "id": "hc_003",
+    "parcelId": "z_002",
+    "label": "Lechuga Marzo-Abril",
+    "startedAt": "2026-03-05",
+    "expectedEndAt": "2026-05-05",
+    "status": "active",
+    "budgetedCost": 450
+  },
+  {
+    "id": "hc_004",
+    "parcelId": "z_003",
+    "label": "Cosecha Principal 2025",
+    "startedAt": "2025-04-01",
+    "expectedEndAt": "2025-12-30",
+    "closedAt": "2025-12-28",
+    "status": "closed",
+    "budgetedCost": 3800
+  }
+]

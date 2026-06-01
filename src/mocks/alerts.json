@@ -1,0 +1,72 @@
+[
+  {
+    "id": "a_001",
+    "farmId": "f_001",
+    "zoneId": "z_001",
+    "ruleId": "ar_sys_z_001_soil_moisture_low",
+    "category": "sensor",
+    "severity": "warning",
+    "status": "active",
+    "title": "Humedad de suelo baja en Invernadero Norte",
+    "message": "La humedad de suelo (32%) está por debajo del mínimo ideal (35%) para tomate.",
+    "trigger": {
+      "metric": "soil_moisture",
+      "value": 32,
+      "unit": "%",
+      "comparator": "below",
+      "thresholdValue": 35
+    },
+    "createdAt": "2026-05-04T08:05:00.000Z"
+  },
+  {
+    "id": "a_002",
+    "farmId": "f_001",
+    "zoneId": "z_002",
+    "ruleId": "ar_sys_z_002_air_temperature_high",
+    "category": "sensor",
+    "severity": "critical",
+    "status": "active",
+    "title": "Temperatura del aire crítica en Lote Sur",
+    "message": "La temperatura (33°C) supera el máximo crítico (30°C) para lechuga romana.",
+    "trigger": {
+      "metric": "air_temperature",
+      "value": 33,
+      "unit": "°C",
+      "comparator": "above",
+      "thresholdValue": 30
+    },
+    "createdAt": "2026-05-05T13:42:00.000Z"
+  },
+  {
+    "id": "a_003",
+    "farmId": "f_001",
+    "zoneId": "z_003",
+    "ruleId": "ar_sys_z_003_humidity_high",
+    "category": "sensor",
+    "severity": "warning",
+    "status": "acknowledged",
+    "title": "Humedad relativa alta en Cafetal Loma Alta",
+    "message": "La humedad relativa (88%) está por encima del ideal (85%). Riesgo de roya.",
+    "trigger": {
+      "metric": "humidity",
+      "value": 88,
+      "unit": "%",
+      "comparator": "above",
+      "thresholdValue": 85
+    },
+    "createdAt": "2026-05-03T19:10:00.000Z",
+    "acknowledgedAt": "2026-05-03T19:18:00.000Z"
+  },
+  {
+    "id": "a_004",
+    "farmId": "f_001",
+    "zoneId": "z_001",
+    "category": "irrigation",
+    "severity": "info",
+    "status": "resolved",
+    "title": "Riego programado completado",
+    "message": "Ciclo de riego de Invernadero Norte ejecutado sin incidentes.",
+    "createdAt": "2026-05-02T06:00:00.000Z",
+    "resolvedAt": "2026-05-02T06:30:00.000Z"
+  }
+]

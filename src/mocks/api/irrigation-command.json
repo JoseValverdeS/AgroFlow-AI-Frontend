@@ -1,0 +1,29 @@
+{
+  "request": {
+    "zoneId": "zone-a",
+    "mode": "manual",
+    "durationMinutes": 12,
+    "schedule": "2026-05-04T15:00:00.000Z"
+  },
+  "ackPending": {
+    "commandId": "cmd-9f3a",
+    "status": "pending",
+    "timestamp": "2026-05-04T14:42:00.123Z"
+  },
+  "ackAccepted": {
+    "commandId": "cmd-9f3a",
+    "status": "accepted",
+    "timestamp": "2026-05-04T14:42:01.456Z"
+  },
+  "ackExecuted": {
+    "commandId": "cmd-9f3a",
+    "status": "executed",
+    "timestamp": "2026-05-04T14:54:02.789Z"
+  },
+  "ackFailed": {
+    "commandId": "cmd-9f3a",
+    "status": "failed",
+    "timestamp": "2026-05-04T14:42:32.000Z",
+    "reason": "Sin caudal detectado tras 30 s"
+  }
+}

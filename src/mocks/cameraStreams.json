@@ -1,0 +1,11 @@
+[
+  {
+    "id": "cam_001",
+    "zoneId": "z_001",
+    "name": "Camara Invernadero Norte",
+    "protocol": "hls",
+    "url": "https://stream.example.test/cam_001/index.m3u8",
+    "status": "online",
+    "lastSeenAt": "2026-05-04T08:04:30.000Z"
+  }
+]

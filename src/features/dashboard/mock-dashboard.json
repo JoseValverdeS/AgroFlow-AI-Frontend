@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "loteId": "lote-mn3",
+    "loteName": "Maíz N-3",
+    "status": "atencion",
+    "healthIndex": 78,
+    "updatedAtIso": "2026-05-04T13:56:00.000Z"
+  },
+  "alerts": [
+    {
+      "id": "alert-1",
+      "severity": "critical",
+      "title": "Riego sector 4 detenido",
+      "detectedAtIso": "2026-05-04T13:52:00.000Z",
+      "primaryAction": { "label": "Resolver", "href": "/alerts/alert-1" }
+    },
+    {
+      "id": "alert-2",
+      "severity": "warning",
+      "title": "Estrés hídrico sector 2",
+      "detectedAtIso": "2026-05-04T13:38:00.000Z",
+      "primaryAction": { "label": "Ver", "href": "/alerts/alert-2" }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "soil-moisture",
+      "label": "Humedad de suelo",
+      "value": 32,
+      "unit": "%",
+      "status": "warning",
+      "delta": -4,
+      "updatedAtIso": "2026-05-04T13:55:00.000Z",
+      "sparkline": [38, 37, 37, 36, 35, 34, 33, 33, 32]
+    },
+    {
+      "id": "temperature",
+      "label": "Temperatura",
+      "value": 28,
+      "unit": "°C",
+      "status": "ok",
+      "delta": 2,
+      "updatedAtIso": "2026-05-04T13:55:00.000Z",
+      "sparkline": [25, 25, 26, 27, 27, 28, 28, 28, 28]
+    },
+    {
+      "id": "irrigation-today",
+      "label": "Riego hoy",
+      "value": 12,
+      "unit": "mm",
+      "status": "ok",
+      "delta": null,
+      "updatedAtIso": "2026-05-04T13:00:00.000Z"
+    },
+    {
+      "id": "et0",
+      "label": "ET₀",
+      "value": 5.2,
+      "unit": "mm/d",
+      "status": "ok",
+      "delta": 0,
+      "updatedAtIso": "2026-05-04T12:00:00.000Z"
+    }
+  ],
+  "recommendation": {
+    "id": "rec-1",
+    "text": "Adelantar riego del sector 2 a las 15:00",
+    "confidence": "high",
+    "reason": "Humedad de suelo cayó 4 % en 6 h y ET₀ proyectada > 6 mm."
+  },
+  "weather": [
+    { "label": "now",     "temperatureC": 28, "summary": "Despejado" },
+    { "label": "next12h", "temperatureC": 31, "summary": "Soleado" },
+    { "label": "next3d",  "rainMm": 18, "summary": "Lluvia 18 mm" }
+  ],
+  "tasks": { "todayCount": 3, "pendingApprovalCount": 1 },
+  "connection": "online"
+}

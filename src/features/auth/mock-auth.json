@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "usr_01",
+      "email": "emanuel@gmail.com",
+      "fullName": "Emanuel Barrantes",
+      "passwordHash": "mock::123456789",
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "usr_02",
+      "email": "ana@finca-andes.co",
+      "fullName": "Ana Salazar",
+      "passwordHash": "mock::Cosecha2026",
+      "createdAt": "2026-02-02T14:30:00.000Z"
+    }
+  ],
+  "resetTokens": [
+    {
+      "token": "rst_demo_expired",
+      "email": "ana@finca-andes.co",
+      "expiresAt": "2026-04-30T12:00:00.000Z"
+    },
+    {
+      "token": "rst_demo_valid",
+      "email": "emanuel@agroflow.dev",
+      "expiresAt": "2099-12-31T23:59:00.000Z"
+    }
+  ],
+  "copy": {
+    "login": {
+      "title": "Entra a AgroFlow",
+      "subtitle": "Gestiona tu finca con IA, en un solo lugar.",
+      "submit": "Continuar",
+      "switchLabel": "¿Aún no tienes cuenta? Crear una",
+      "switchHref": "/(auth)/register",
+      "forgotLink": "¿Olvidaste tu contraseña?"
+    },
+    "register": {
+      "title": "Crea tu cuenta",
+      "subtitle": "Empieza gratis. Sin tarjeta.",
+      "submit": "Crear cuenta",
+      "switchLabel": "¿Ya tienes cuenta? Entrar",
+      "switchHref": "/(auth)/login",
+      "terms": "Al continuar aceptas nuestros Términos y Política de privacidad."
+    },
+    "forgot": {
+      "title": "Recuperar acceso",
+      "subtitle": "Te enviamos un enlace para crear una nueva contraseña.",
+      "submit": "Enviar enlace",
+      "switchLabel": "Volver a entrar",
+      "switchHref": "/(auth)/login",
+      "confirmation": "Si tu email está registrado, te llegará un enlace en unos minutos. Revisa también spam."
+    }
+  },
+  "passwordRules": {
+    "minLength": 8,
+    "forbidCommonLeaks": true
+  }
+}

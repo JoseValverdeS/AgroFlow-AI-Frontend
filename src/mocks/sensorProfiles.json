@@ -1,0 +1,48 @@
+[
+  {
+    "id": "sp_basic",
+    "name": "Básico",
+    "description": "Humedad y temperatura del suelo. Ideal para huertos pequeños.",
+    "tier": "basic",
+    "channels": [
+      { "metric": "soil_moisture", "sampleEveryMinutes": 30, "warnBelow": 20, "warnAbove": 80 },
+      { "metric": "soil_temperature", "sampleEveryMinutes": 30, "warnBelow": 8, "warnAbove": 32 }
+    ],
+    "includesCamera": false,
+    "recommendedDevice": "AgroNode Lite",
+    "isPreset": true
+  },
+  {
+    "id": "sp_standard",
+    "name": "Estándar",
+    "description": "Suelo + ambiente: humedad, temperatura, humedad relativa y pH.",
+    "tier": "standard",
+    "channels": [
+      { "metric": "soil_moisture", "sampleEveryMinutes": 15, "warnBelow": 25, "warnAbove": 75 },
+      { "metric": "soil_temperature", "sampleEveryMinutes": 15, "warnBelow": 10, "warnAbove": 30 },
+      { "metric": "air_temperature", "sampleEveryMinutes": 15, "warnBelow": 12, "warnAbove": 34 },
+      { "metric": "humidity", "sampleEveryMinutes": 15, "warnBelow": 40, "warnAbove": 90 },
+      { "metric": "ph", "sampleEveryMinutes": 60, "warnBelow": 5.5, "warnAbove": 7.5 }
+    ],
+    "includesCamera": false,
+    "recommendedDevice": "AgroNode Standard",
+    "isPreset": true
+  },
+  {
+    "id": "sp_advanced",
+    "name": "Avanzado",
+    "description": "Suite completa con conductividad eléctrica y cámara para fenotipado.",
+    "tier": "advanced",
+    "channels": [
+      { "metric": "soil_moisture", "sampleEveryMinutes": 10, "warnBelow": 28, "warnAbove": 72 },
+      { "metric": "soil_temperature", "sampleEveryMinutes": 10, "warnBelow": 11, "warnAbove": 29 },
+      { "metric": "air_temperature", "sampleEveryMinutes": 10, "warnBelow": 13, "warnAbove": 33 },
+      { "metric": "humidity", "sampleEveryMinutes": 10, "warnBelow": 45, "warnAbove": 88 },
+      { "metric": "ph", "sampleEveryMinutes": 30, "warnBelow": 5.8, "warnAbove": 7.2 },
+      { "metric": "ec", "sampleEveryMinutes": 30, "warnBelow": 1.2, "warnAbove": 3.0 }
+    ],
+    "includesCamera": true,
+    "recommendedDevice": "AgroNode Pro + Cámara IP",
+    "isPreset": true
+  }
+]

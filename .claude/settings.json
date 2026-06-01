@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"c:/GITHUB/AgroFlow-AI\" branch -a)",
+      "Bash(git -C \"c:/GITHUB/AgroFlow-AI\" worktree list)"
+    ]
+  }
+}

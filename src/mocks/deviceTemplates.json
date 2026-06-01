@@ -1,0 +1,124 @@
+[
+  {
+    "id": "dt_multipurpose_basic",
+    "name": "RPi-Multipurpose-Básico",
+    "description": "Raspberry Pi 4 todo-en-uno: humedad y temperatura de suelo + 1 actuador. Para huertos pequeños.",
+    "hardware": {
+      "boardModel": "rpi4-2gb",
+      "connectivity": ["wifi"],
+      "powerSource": "mains"
+    },
+    "peripherals": {
+      "cameras": [],
+      "sensors": [
+        { "metric": "soil_moisture", "count": 1, "sampleEveryMinutes": 30, "warnBelow": 20, "warnAbove": 80 },
+        { "metric": "soil_temperature", "count": 1, "sampleEveryMinutes": 30, "warnBelow": 8, "warnAbove": 32 }
+      ],
+      "actuators": [
+        { "kind": "pump", "count": 1 }
+      ]
+    },
+    "suggestedRoles": ["multipurpose", "sensors"],
+    "isPreset": true
+  },
+  {
+    "id": "dt_multipurpose_standard",
+    "name": "RPi-Multipurpose-Estándar",
+    "description": "Suelo + ambiente + riego: humedad, temp, HR, pH, bomba y aspersor. Caso típico del MVP.",
+    "hardware": {
+      "boardModel": "rpi4-4gb",
+      "connectivity": ["wifi", "ethernet"],
+      "powerSource": "mains+ups"
+    },
+    "peripherals": {
+      "cameras": [],
+      "sensors": [
+        { "metric": "soil_moisture", "count": 2, "sampleEveryMinutes": 15, "warnBelow": 25, "warnAbove": 75 },
+        { "metric": "soil_temperature", "count": 1, "sampleEveryMinutes": 15, "warnBelow": 10, "warnAbove": 30 },
+        { "metric": "air_temperature", "count": 1, "sampleEveryMinutes": 15, "warnBelow": 12, "warnAbove": 34 },
+        { "metric": "humidity", "count": 1, "sampleEveryMinutes": 15, "warnBelow": 40, "warnAbove": 90 },
+        { "metric": "ph", "count": 1, "sampleEveryMinutes": 60, "warnBelow": 5.5, "warnAbove": 7.5 }
+      ],
+      "actuators": [
+        { "kind": "pump", "count": 1 },
+        { "kind": "sprinkler", "count": 2 }
+      ]
+    },
+    "suggestedRoles": ["multipurpose"],
+    "isPreset": true
+  },
+  {
+    "id": "dt_multipurpose_advanced",
+    "name": "RPi-Multipurpose-Avanzado",
+    "description": "Suite completa con cámara IMX500 (AI on-device), sensores premium y orquestación local.",
+    "hardware": {
+      "boardModel": "rpi4-8gb",
+      "connectivity": ["ethernet", "wifi", "4g"],
+      "powerSource": "mains+ups"
+    },
+    "peripherals": {
+      "cameras": [
+        { "model": "imx500", "count": 1, "aiOnDevice": true }
+      ],
+      "sensors": [
+        { "metric": "soil_moisture", "count": 3, "sampleEveryMinutes": 10, "warnBelow": 28, "warnAbove": 72 },
+        { "metric": "soil_temperature", "count": 2, "sampleEveryMinutes": 10, "warnBelow": 11, "warnAbove": 29 },
+        { "metric": "air_temperature", "count": 1, "sampleEveryMinutes": 10, "warnBelow": 13, "warnAbove": 33 },
+        { "metric": "humidity", "count": 1, "sampleEveryMinutes": 10, "warnBelow": 45, "warnAbove": 88 },
+        { "metric": "ph", "count": 1, "sampleEveryMinutes": 30, "warnBelow": 5.8, "warnAbove": 7.2 },
+        { "metric": "ec", "count": 1, "sampleEveryMinutes": 30, "warnBelow": 1.2, "warnAbove": 3.0 },
+        { "metric": "light_intensity", "count": 1, "sampleEveryMinutes": 30 }
+      ],
+      "actuators": [
+        { "kind": "pump", "count": 1 },
+        { "kind": "sprinkler", "count": 4 },
+        { "kind": "valve", "count": 2 },
+        { "kind": "light", "count": 2 }
+      ]
+    },
+    "suggestedRoles": ["multipurpose", "automation"],
+    "isPreset": true
+  },
+  {
+    "id": "dt_camera_only",
+    "name": "RPi-Solo-Cámaras",
+    "description": "RPi dedicado a streams de cámara IMX500 con MediaMTX. Sin sensores ni actuadores.",
+    "hardware": {
+      "boardModel": "rpi4-4gb",
+      "connectivity": ["ethernet", "wifi"],
+      "powerSource": "mains"
+    },
+    "peripherals": {
+      "cameras": [
+        { "model": "imx500", "count": 2, "aiOnDevice": true }
+      ],
+      "sensors": [],
+      "actuators": []
+    },
+    "suggestedRoles": ["camera"],
+    "isPreset": true
+  },
+  {
+    "id": "dt_irrigation_only",
+    "name": "RPi-Riego-Pesado",
+    "description": "RPi dedicado a riego: bomba principal, válvulas zonales y aspersores múltiples.",
+    "hardware": {
+      "boardModel": "rpi4-2gb",
+      "connectivity": ["ethernet"],
+      "powerSource": "mains+ups"
+    },
+    "peripherals": {
+      "cameras": [],
+      "sensors": [
+        { "metric": "soil_moisture", "count": 1, "sampleEveryMinutes": 5 }
+      ],
+      "actuators": [
+        { "kind": "pump", "count": 1 },
+        { "kind": "sprinkler", "count": 8 },
+        { "kind": "valve", "count": 4 }
+      ]
+    },
+    "suggestedRoles": ["irrigation"],
+    "isPreset": true
+  }
+]

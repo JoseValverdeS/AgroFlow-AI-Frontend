@@ -1,0 +1,40 @@
+{
+  "farmId": "farm-001",
+  "updatedAt": "2026-05-04T13:55:00.000Z",
+  "metrics": [
+    {
+      "key": "soil-moisture",
+      "value": 32,
+      "unit": "%",
+      "status": "warning",
+      "delta": -4,
+      "updatedAt": "2026-05-04T13:55:00.000Z",
+      "sparkline": [38, 37, 37, 36, 35, 34, 33, 33, 32]
+    },
+    {
+      "key": "temperature",
+      "value": 28,
+      "unit": "°C",
+      "status": "ok",
+      "delta": 2,
+      "updatedAt": "2026-05-04T13:55:00.000Z",
+      "sparkline": [25, 25, 26, 27, 27, 28, 28, 28, 28]
+    },
+    {
+      "key": "irrigation-today",
+      "value": 12,
+      "unit": "mm",
+      "status": "ok",
+      "delta": null,
+      "updatedAt": "2026-05-04T13:00:00.000Z"
+    },
+    {
+      "key": "et0",
+      "value": 5.2,
+      "unit": "mm/d",
+      "status": "ok",
+      "delta": 0,
+      "updatedAt": "2026-05-04T12:00:00.000Z"
+    }
+  ]
+}

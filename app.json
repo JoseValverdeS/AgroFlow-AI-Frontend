@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "AgroFlow AI",
+    "slug": "agroflow-ai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "agroflow",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.agroflow.app"
+    },
+    "android": {
+      "package": "com.agroflow.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

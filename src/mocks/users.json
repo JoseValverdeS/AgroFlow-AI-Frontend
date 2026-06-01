@@ -1,0 +1,10 @@
+[
+  {
+    "id": "u_001",
+    "email": "ana@agroflow.test",
+    "fullName": "Ana Rivera",
+    "role": "owner",
+    "farmIds": ["f_001"],
+    "createdAt": "2026-01-15T10:00:00.000Z"
+  }
+]
